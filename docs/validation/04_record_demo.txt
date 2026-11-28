@@ -1,0 +1,4 @@
+00:00 +0: loading ./tool/record_demo_test.dart
+00:00 +0: Record real Flutter onboarding and Sebha interactions
+Recorded 655 genuine Flutter frames at 12 fps in <verification workspace>/verification/demo_frames
+01:11 +1: All tests passed!

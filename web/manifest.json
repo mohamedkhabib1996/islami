@@ -1,0 +1,35 @@
+{
+    "name": "Islami",
+    "short_name": "Islami",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#202020",
+    "theme_color": "#E2BE7F",
+    "description": "Islami — صفحات تعريفية وسبحة تفاعلية.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

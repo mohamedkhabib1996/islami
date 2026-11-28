@@ -1,0 +1,29 @@
+name: islami_onboarding_sebha
+description: Route Islami assignment - Onboarding and Sebha screens only.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: JannaLT
+      fonts:
+        - asset: assets/fonts/JannaLT-Bold.ttf
+          weight: 700
+    - family: Kamali
+      fonts:
+        - asset: assets/fonts/Kamali-Regular.ttf
+          weight: 400

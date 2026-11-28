@@ -1,0 +1,12 @@
+00:00 +0: loading ./test/app_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: Next and Back show the original onboarding pages
+00:01 +1: Swiping changes the active page and keeps Next synchronized
+00:01 +2: All five pages lead to a single fresh Sebha screen
+00:01 +3: Small phone and enlarged text keep the complete flow reachable
+00:01 +4: Sebha increments once per tap and rotates its body
+00:01 +5: 33-count boundaries change dhikr and complete a full cycle
+00:02 +6: Head and bead body both count, including in landscape
+00:02 +7: Accessible Sebha control announces the current dhikr and count
+00:02 +8: (tearDownAll)
+00:02 +8: All tests passed!
